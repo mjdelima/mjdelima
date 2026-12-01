@@ -26,12 +26,13 @@ I build and secure internal applications for government operations. As an Inform
 
 ## GitHub activity
 
-- **1,634 contributions** in the year ending Dec 01, 2026, across **178 active days**.
-- **Most common primary languages** across my public, non-fork repositories as of Dec 01, 2026 — Java (12), Visual Basic .NET (2). JavaScript, Liquid, Shell, Visual Basic, Vue each lead one repository.
+![GitHub contribution heatmap showing 1,634 contributions across 178 active days through Dec 1, 2026](assets/analytics/contributions.svg)
+
+![Primary languages by public non-fork repository count. Java: 12, Visual Basic .NET: 2, JavaScript: 1, Liquid: 1, Shell: 1, Visual Basic: 1, Vue: 1](assets/analytics/languages.svg)
 
 [Live GitHub contribution graph](https://github.com/mjdelima#js-contribution-activity-description) · [Public repositories](https://github.com/mjdelima?tab=repositories&type=source)
 
-GitHub's contribution total includes anonymized activity from private repositories when **Private contributions** is enabled in profile contribution settings.
+The contribution chart includes anonymized private activity. The language chart covers public repositories.
 
 ## Credentials
 
