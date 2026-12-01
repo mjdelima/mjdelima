@@ -27,13 +27,13 @@ I build and secure internal applications for government operations. As an Inform
 
 ## GitHub activity
 
-![GitHub contribution heatmap showing 1,634 contributions across 178 active days through Dec 1, 2026](assets/analytics/contributions.svg)
+![GitHub contribution heatmap for the past year](assets/analytics/contributions.svg)
 
-![Primary languages by public non-fork repository count. Java: 12, Visual Basic .NET: 2, JavaScript: 1, Liquid: 1, Shell: 1, Visual Basic: 1, Vue: 1](assets/analytics/languages.svg)
+![Primary languages ranked by public non-fork repository count](assets/analytics/languages.svg)
 
 [Live GitHub contribution graph](https://github.com/mjdelima#js-contribution-activity-description) · [Public repositories](https://github.com/mjdelima?tab=repositories&type=source)
 
-The contribution chart includes anonymized private activity. The language chart covers public repositories.
+Both charts are scheduled to refresh every 15 minutes. The heatmap includes anonymized private activity. The language chart covers public, non-fork repositories.
 
 ## Credentials
 

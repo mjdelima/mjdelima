@@ -9,8 +9,8 @@
 <text x="22" y="128" font-size="10" fill="#b2c3d3" font-weight="400" text-anchor="start">Mon</text>
 <text x="22" y="154" font-size="10" fill="#b2c3d3" font-weight="400" text-anchor="start">Wed</text>
 <text x="22" y="180" font-size="10" fill="#b2c3d3" font-weight="400" text-anchor="start">Fri</text>
-<text x="50" y="94" font-size="11" fill="#b2c3d3" font-weight="400" text-anchor="start">Dec</text>
 <rect x="50" y="106" width="10" height="10" rx="2" fill="#263549"/>
+<text x="50" y="94" font-size="11" fill="#b2c3d3" font-weight="400" text-anchor="start">Dec</text>
 <rect x="50" y="119" width="10" height="10" rx="2" fill="#187a60"/>
 <rect x="50" y="132" width="10" height="10" rx="2" fill="#187a60"/>
 <rect x="50" y="145" width="10" height="10" rx="2" fill="#187a60"/>
