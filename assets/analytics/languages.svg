@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="307" viewBox="0 0 760 307" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" role="img" aria-labelledby="title desc">
 <title id="title">Primary languages in public repositories</title>
-<desc id="desc">Java: 12, Visual Basic .NET: 2, JavaScript: 1, Liquid: 1, Shell: 1, Visual Basic: 1, Vue: 1</desc>
-<rect x="0.5" y="0.5" width="759" height="306" rx="16" fill="#101c2d" stroke="#35455a"/>
+<desc id="desc">Java: 12, Visual Basic .NET: 2, JavaScript: 1, Liquid: 1, Python: 1, Shell: 1, Visual Basic: 1, Vue: 1</desc>
+<rect x="0.5" y="0.5" width="759" height="335" rx="16" fill="#101c2d" stroke="#35455a"/>
 <g font-family="DejaVu Sans, Arial, sans-serif">
 <text x="24" y="36" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="start">Languages used</text>
 <text x="24" y="62" font-size="14" fill="#b2c3d3" font-weight="400" text-anchor="start">Primary language per public, non-fork repository</text>
@@ -21,17 +21,21 @@
 <rect x="200" y="175" width="496" height="15" rx="5" fill="#263549"/>
 <rect x="200" y="175" width="41" height="15" rx="5" fill="#3d9e89"/>
 <text x="736" y="187" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="end">1</text>
-<text x="24" y="216" font-size="14" fill="#f1f5f9" font-weight="400" text-anchor="start">Shell</text>
+<text x="24" y="216" font-size="14" fill="#f1f5f9" font-weight="400" text-anchor="start">Python</text>
 <rect x="200" y="204" width="496" height="15" rx="5" fill="#263549"/>
 <rect x="200" y="204" width="41" height="15" rx="5" fill="#3d9e89"/>
 <text x="736" y="216" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="end">1</text>
-<text x="24" y="245" font-size="14" fill="#f1f5f9" font-weight="400" text-anchor="start">Visual Basic</text>
+<text x="24" y="245" font-size="14" fill="#f1f5f9" font-weight="400" text-anchor="start">Shell</text>
 <rect x="200" y="233" width="496" height="15" rx="5" fill="#263549"/>
 <rect x="200" y="233" width="41" height="15" rx="5" fill="#3d9e89"/>
 <text x="736" y="245" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="end">1</text>
-<text x="24" y="274" font-size="14" fill="#f1f5f9" font-weight="400" text-anchor="start">Vue</text>
+<text x="24" y="274" font-size="14" fill="#f1f5f9" font-weight="400" text-anchor="start">Visual Basic</text>
 <rect x="200" y="262" width="496" height="15" rx="5" fill="#263549"/>
 <rect x="200" y="262" width="41" height="15" rx="5" fill="#3d9e89"/>
 <text x="736" y="274" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="end">1</text>
+<text x="24" y="303" font-size="14" fill="#f1f5f9" font-weight="400" text-anchor="start">Vue</text>
+<rect x="200" y="291" width="496" height="15" rx="5" fill="#263549"/>
+<rect x="200" y="291" width="41" height="15" rx="5" fill="#3d9e89"/>
+<text x="736" y="303" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="end">1</text>
 </g>
 </svg>
