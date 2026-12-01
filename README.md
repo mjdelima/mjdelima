@@ -26,24 +26,23 @@ I build and secure internal applications for government operations. As an Inform
 
 ## GitHub activity
 
-[View my GitHub contribution history](https://github.com/mjdelima#js-contribution-activity-description)
+- **1,634 contributions** in the year ending Dec 01, 2026, across **178 active days**.
+- **Most common primary languages** across my public, non-fork repositories as of Dec 01, 2026 — Java (12), Visual Basic .NET (2). JavaScript, Liquid, Shell, Visual Basic, Vue each lead one repository.
 
-![GitHub activity stats for mjdelima](https://github-readme-stats.vercel.app/api?username=mjdelima&show_icons=true&theme=transparent)
+[Live GitHub contribution graph](https://github.com/mjdelima#js-contribution-activity-description) · [Public repositories](https://github.com/mjdelima?tab=repositories&type=source)
 
-![Most-used languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=mjdelima&layout=compact&theme=transparent)
-
-![GitHub profile views](https://komarev.com/ghpvc/?username=mjdelima&label=Profile%20views&color=334155)
+GitHub's contribution total includes anonymized activity from private repositories when **Private contributions** is enabled in profile contribution settings.
 
 ## Credentials
 
-| Credential | Issuer |
-| --- | --- |
-| [Ethical Hacker](https://www.credly.com/badges/6d804ee3-7c64-464e-8fd1-68c53436d42d/public_url) | Cisco |
-| [Cyber Threat Management](https://www.credly.com/badges/5de7b445-afdc-4c87-b2cd-207409e69f08/public_url) | Cisco |
-| [Data Analytics Essentials](https://www.credly.com/badges/a2b29191-e8c4-4ad0-bfd9-73e80b2b5b42/public_url) | Cisco |
-| [HTML Essentials](https://www.credly.com/badges/24aa90b1-51e4-4a24-a120-aeb5c18c2980/public_url) | Cisco |
-| [Python Essentials 1](https://www.credly.com/badges/9a968d8a-0d5d-4fcc-bf1e-825d7fd8a568/public_url) | Cisco |
-| [CSS Essentials](https://www.credly.com/badges/736240f9-0d18-4c6f-b53e-1c658307de72/public_url) | Cisco |
-| [Microsoft Office Specialist: Excel Associate (Office 2019)](https://www.credly.com/badges/80bc4839-1b58-480a-9f38-b15fd856f91c/public_url) | Microsoft |
+| Badge | Credential | Issuer |
+| --- | --- | --- |
+| <a href="https://www.credly.com/badges/6d804ee3-7c64-464e-8fd1-68c53436d42d/public_url"><img src="assets/credentials/ethical-hacker.png" alt="Ethical Hacker badge" width="48"></a> | [Ethical Hacker](https://www.credly.com/badges/6d804ee3-7c64-464e-8fd1-68c53436d42d/public_url) | Cisco |
+| <a href="https://www.credly.com/badges/5de7b445-afdc-4c87-b2cd-207409e69f08/public_url"><img src="assets/credentials/cyber-threat-management.png" alt="Cyber Threat Management badge" width="48"></a> | [Cyber Threat Management](https://www.credly.com/badges/5de7b445-afdc-4c87-b2cd-207409e69f08/public_url) | Cisco |
+| <a href="https://www.credly.com/badges/a2b29191-e8c4-4ad0-bfd9-73e80b2b5b42/public_url"><img src="assets/credentials/data-analytics-essentials.png" alt="Data Analytics Essentials badge" width="48"></a> | [Data Analytics Essentials](https://www.credly.com/badges/a2b29191-e8c4-4ad0-bfd9-73e80b2b5b42/public_url) | Cisco |
+| <a href="https://www.credly.com/badges/24aa90b1-51e4-4a24-a120-aeb5c18c2980/public_url"><img src="assets/credentials/html-essentials.png" alt="HTML Essentials badge" width="48"></a> | [HTML Essentials](https://www.credly.com/badges/24aa90b1-51e4-4a24-a120-aeb5c18c2980/public_url) | Cisco |
+| <a href="https://www.credly.com/badges/9a968d8a-0d5d-4fcc-bf1e-825d7fd8a568/public_url"><img src="assets/credentials/python-essentials-1.png" alt="Python Essentials 1 badge" width="48"></a> | [Python Essentials 1](https://www.credly.com/badges/9a968d8a-0d5d-4fcc-bf1e-825d7fd8a568/public_url) | Cisco |
+| <a href="https://www.credly.com/badges/736240f9-0d18-4c6f-b53e-1c658307de72/public_url"><img src="assets/credentials/css-essentials.png" alt="CSS Essentials badge" width="48"></a> | [CSS Essentials](https://www.credly.com/badges/736240f9-0d18-4c6f-b53e-1c658307de72/public_url) | Cisco |
+| <a href="https://www.credly.com/badges/80bc4839-1b58-480a-9f38-b15fd856f91c/public_url"><img src="assets/credentials/microsoft-office-specialist-excel-associate-office-2019.png" alt="Microsoft Office Specialist: Excel Associate (Office 2019) badge" width="48"></a> | [Microsoft Office Specialist: Excel Associate (Office 2019)](https://www.credly.com/badges/80bc4839-1b58-480a-9f38-b15fd856f91c/public_url) | Microsoft |
 
 [Credly profile](https://www.credly.com/users/mjdelima) · [Portfolio experience](https://mjdelima.vercel.app/#experience)
