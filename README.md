@@ -1,49 +1,21 @@
-# Hey, I'm @mjdelima 👋
+# Mc Joshua Y. de Lima
 
-> Full‑stack web developer • Laravel + MySQL backend • React/Vue 3 frontends
+**Senior Cybersecurity Analyst · DevSecOps · Full-stack Engineering**
 
-I build reliable, well-documented web applications end to end—crafting clean APIs, fast UIs, and maintainable codebases.
+I build and secure internal applications for government operations. As an Information Technology Officer II at the Department of Social Welfare and Development (Region IV-A), I work on application security, enterprise integrations, and production deployments. I previously taught information technology and served as a program chair at Laguna University.
 
-- 🔭 Currently focused on: Laravel 13 and React
-- 🧰 Core stack: MySQL • Laravel • React • Vue 3 • Java
-- 💬 Ask me about: _API design, query optimization_
-- 🌱 Learning: _Cybersecurity, Red Teaming, CI/CD_
-- 🎯 2026 goals: _Become a Certified Red Team Analyst_
+[Portfolio](https://mjdelima.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mcjoshuadelima) · [Email](mailto:mcjoshuadelima@gmail.com)
 
----
+## Selected projects
 
-## 🧰 Toolbox
+- Built attendance correction and approval workflows, integrated biometric timekeeping, and improved payroll batch validation. [IPPMIS](https://mjdelima.vercel.app/#ippmis)
+- Maintained a reusable Laravel starter for internal applications with Active Directory sign-in and API authentication. [AD Login Template](https://mjdelima.vercel.app/#ad-login-template)
+- Built document routing and tracking, improved PDF annotation and signing, and added QR-based verification for generated documents. [Document Forwarding](https://mjdelima.vercel.app/#document-forwarding)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=fff)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000)
-![Vue%203](https://img.shields.io/badge/Vue%203-4FC08D?logo=vuedotjs&logoColor=fff)
-![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=fff)
+## Technical focus
 
----
+- **Application security** — Active Directory and LDAP integration, multi-factor authentication, and role-based access control.
+- **Software engineering** — Laravel, React, TypeScript, Django, MySQL, and REST APIs.
+- **Delivery and operations** — Docker, Nginx, CI/CD, production troubleshooting, and code review.
 
-## 🗺️ What I’m Working On
-
-- Building: _[product/feature]_ → _[for audience/use case]_  
-- Improving: _[system/tool]_ → _[goal or metric]_  
-- Exploring: _[new tech]_ → _[why it matters]_  
----
-
-## 📫 Reach Me
-
-
-- Email: mcjoshuadelima@gmail.com  
-- LinkedIn: https://www.linkedin.com/in/mcjoshuadelima  
-- Portfolio: https://mjdelima.vercel.app
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mjdelima&show_icons=true&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mjdelima&layout=compact&theme=transparent)
-
-![Profile views](https://komarev.com/ghpvc/?username=mjdelima&color=0e75b6)
-
----
-
-If you like tidy repos and clear docs, you’re in the right place. Thanks for visiting!
+[Experience](https://mjdelima.vercel.app/#experience) · [Credentials](https://mjdelima.vercel.app/#credentials)
