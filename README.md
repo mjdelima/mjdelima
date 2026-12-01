@@ -23,6 +23,7 @@ I build and secure internal applications for government operations. As an Inform
 - **Application security** — Active Directory and LDAP integration, multi-factor authentication, and role-based access control.
 - **Software engineering** — Laravel, React, TypeScript, Django, MySQL, and REST APIs.
 - **Delivery and operations** — Docker, Nginx, CI/CD, production troubleshooting, and code review.
+- **Monitoring and observability** — Grafana dashboards, Prometheus metrics, and Loki log aggregation.
 
 ## GitHub activity
 
