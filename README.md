@@ -33,7 +33,7 @@ I build and secure internal applications for government operations. As an Inform
 
 [Live GitHub contribution graph](https://github.com/mjdelima#js-contribution-activity-description) · [Public repositories](https://github.com/mjdelima?tab=repositories&type=source)
 
-Both charts are scheduled to refresh every 15 minutes. The heatmap includes anonymized private activity. The language chart covers public, non-fork repositories.
+Both charts are scheduled to refresh once a day. The heatmap includes anonymized private activity. The language chart covers public, non-fork repositories.
 
 ## Credentials
 
